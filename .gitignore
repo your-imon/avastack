@@ -1,0 +1,23 @@
+# Secrets & credentials
+.env
+*.env
+*credentials*
+*secret*
+*.pem
+*.key
+
+# Media & renders (publish examples deliberately, not by accident)
+*.mp4
+*.mov
+*.mp3
+*.wav
+renders/
+exports/
+
+# Tool caches
+__pycache__/
+node_modules/
+.cache/
+
+# Local-only denylist for scripts/check-private.sh
+.private-denylist
